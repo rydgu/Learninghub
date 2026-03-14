@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پلاتفۆرمی فێربوون</title>
+    <style>
+        /* CSS Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #000000; /* ڕەنگی ڕەشی تاتار */
+            color: #ffffff; /* ڕەنگی سپی بۆ نووسین */
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #333;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00adb5; /* ڕەنگی شینی گەش بۆ جوانی */
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        /* کارتەکانی بابەت */
+        .card {
+            background-color: #111;
+            border: 1px solid #333;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #00adb5;
+        }
+
+        .card h3 {
+            margin-top: 15px;
+            color: #00adb5;
+        }
+
+        .card p {
+            font-size: 0.9em;
+            color: #ccc;
+        }
+
+        .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #00adb5;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background-color: #1a1a1a;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ئەکادیمیای فێربوونی دیجیتاڵی</h1>
+        <nav>
+            <a href="#">سەرەکی</a>
+            <a href="#">کۆرسەکان</a>
+            <a href="#">کتێبخانە</a>
+            <a href="#">دەربارە</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 40px;">نوێترین بابەتەکان</h2>
+        
+        <div class="grid">
+            <div class="card">
+                <div class="icon">🎥</div>
+                <h3>وانە ڤیدیۆییەکان</h3>
+                <p>سەیری نوێترین کۆرسە ڤیدیۆییەکان بکە بە کوالێتی بەرز.</p>
+                <a href="#" class="btn">بینین</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">📚</div>
+                <h3>کتێبی PDF</h3>
+                <p>داگرتنی باشترین سەرچاوە و کتێبە زانستییەکان.</p>
+                <a href="#" class="btn">داگرتن</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">📊</div>
+                <h3>سڵاید و پاوەرپۆینت</h3>
+                <p>کورتەی وانەکان بە شێوەی سڵایدی ڕێکخراو.</p>
+                <a href="#" class="btn">بینین</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎙️</div>
+                <h3>پۆدکاست و دەنگ</h3>
+                <p>گوێگرتن لە وانە دەنگییەکان لە کاتی کارکردندا.</p>
+                <a href="#" class="btn">گوێگرتن</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>مافی پارێزراوە بۆ وێبسایتی فێربوون &copy; 2024</p>
+    </footer>
+
+</body>
+</html>
